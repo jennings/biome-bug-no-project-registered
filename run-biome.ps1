@@ -1,5 +1,9 @@
 $biome = "app/node_modules/@biomejs/cli-win32-x64/biome.exe" 
 
+cd app
+npm install
+cd ..
+
 & $biome version
 
 cat app/src/file.js | `
